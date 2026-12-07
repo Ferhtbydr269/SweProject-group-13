@@ -1,0 +1,38 @@
+name: "📋 Task"
+description: A unit of work for the Kanban board (feature, documentation, diagram, test…)
+title: "[Area] Short task title"
+labels: ["status: backlog"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What needs to be done and why?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      description: Checklist that defines "done" for this task.
+      value: |
+        - [ ] 
+        - [ ] 
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Expected Output (files)
+      description: Which files/folders will be created or changed?
+      placeholder: docs/03-requirements.md
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Suggested Claude Prompt
+      description: A starting prompt the assignee can give to Claude.
+  - type: input
+    id: report
+    attributes:
+      label: Related Report Section
+      placeholder: "III. Requirements"
