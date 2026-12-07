@@ -1,7 +1,7 @@
 name: "📋 Task"
 description: A unit of work for the Kanban board (feature, documentation, diagram, test…)
 title: "[Area] Short task title"
-labels: ["status: backlog"]
+labels: []
 body:
   - type: textarea
     id: description

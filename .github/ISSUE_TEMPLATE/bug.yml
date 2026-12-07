@@ -1,7 +1,7 @@
 name: "🐞 Bug Report"
 description: Something is not working as expected
 title: "[Bug] "
-labels: ["type: bug", "status: backlog"]
+labels: ["type: bug"]
 body:
   - type: textarea
     id: what
